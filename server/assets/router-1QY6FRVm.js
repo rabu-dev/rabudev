@@ -2,7 +2,7 @@ import { useState } from "react";
 import { HeadContent, Link, Scripts, createFileRoute, createRootRoute, createRouter, lazyRouteComponent, useLocation } from "@tanstack/react-router";
 import { jsx, jsxs } from "react/jsx-runtime";
 //#region src/styles.css?url
-var styles_default = "/assets/styles-DBtWWkLc.css";
+var styles_default = "/rabudev/assets/styles-DBtWWkLc.css";
 //#endregion
 //#region src/routes/__root.tsx
 var Route$3 = createRootRoute({

@@ -7,34 +7,34 @@ var tsrStartManifest = () => ({ routes: {
 			"/dashboard",
 			"/profile"
 		],
-		preloads: ["/assets/index-CKfk-I8w.js"],
+		preloads: ["/rabudev/assets/index-CfzfNz1s.js"],
 		scripts: [{ attrs: {
 			type: "module",
 			async: !0,
-			src: "/assets/index-CKfk-I8w.js"
+			src: "/rabudev/assets/index-CfzfNz1s.js"
 		} }]
 	},
 	"/": {
 		filePath: "C:/Users/rabudev/Desktop/rabudev/src/routes/index.tsx",
 		children: void 0,
-		preloads: ["/assets/routes-BR7PROQ7.js", "/assets/button-BusXKyC-.js"]
+		preloads: ["/rabudev/assets/routes-DVigzpbU.js", "/rabudev/assets/button-BtE1rVkR.js"]
 	},
 	"/dashboard": {
 		filePath: "C:/Users/rabudev/Desktop/rabudev/src/routes/dashboard.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/dashboard-Ci8eYddc.js",
-			"/assets/dist-DKKUNBVX.js",
-			"/assets/button-BusXKyC-.js"
+			"/rabudev/assets/dashboard-B9TH-qC7.js",
+			"/rabudev/assets/dist-YQKsUfmQ.js",
+			"/rabudev/assets/button-BtE1rVkR.js"
 		]
 	},
 	"/profile": {
 		filePath: "C:/Users/rabudev/Desktop/rabudev/src/routes/profile.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/profile-B9Pk4ror.js",
-			"/assets/dist-DKKUNBVX.js",
-			"/assets/button-BusXKyC-.js"
+			"/rabudev/assets/profile-BADM-Hp-.js",
+			"/rabudev/assets/dist-YQKsUfmQ.js",
+			"/rabudev/assets/button-BtE1rVkR.js"
 		]
 	}
 } });
